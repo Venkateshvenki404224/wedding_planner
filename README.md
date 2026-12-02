@@ -35,7 +35,7 @@ Requires a Frappe v16 site and nothing else.
 2. From your bench folder, get the app and install it on the site:
 
 ```
-bench get-app <git url of this repo> --branch main
+bench get-app https://github.com/Venkateshvenki404224/wedding_planner --branch main
 bench --site <your-site> install-app wedding_planner
 bench --site <your-site> migrate
 ```
