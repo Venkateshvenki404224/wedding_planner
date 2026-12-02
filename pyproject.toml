@@ -1,0 +1,21 @@
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "wedding_planner"
+authors = [
+    { name = "Benchpress", email = "hello@benchpress.example.com" }
+]
+description = "Budget, cost items, payments and needs for one household planning a wedding, in the Frappe Desk."
+requires-python = ">=3.14,<3.15"
+readme = "README.md"
+dynamic = ["version"]
+license = { text = "MIT" }
+dependencies = [
+    # "frappe~=16.0.0" is installed by bench
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py314"

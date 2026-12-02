@@ -1,0 +1,60 @@
+{
+ "cards": [
+  {
+   "card": "Total Budget"
+  },
+  {
+   "card": "Estimated"
+  },
+  {
+   "card": "Committed"
+  },
+  {
+   "card": "Paid"
+  },
+  {
+   "card": "Balance to Pay"
+  },
+  {
+   "card": "Budget Left"
+  },
+  {
+   "card": "Categories Over Budget"
+  },
+  {
+   "card": "Due in Next 14 Days"
+  },
+  {
+   "card": "Needs Waiting for Approval"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Spend by Category",
+   "chart_options": "{}",
+   "width": "Full"
+  },
+  {
+   "chart": "Paid by Person",
+   "chart_options": "{}",
+   "width": "Half"
+  },
+  {
+   "chart": "Payments over Time",
+   "chart_options": "{}",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-02 14:00:00.000000",
+ "dashboard_name": "Wedding Planner",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-02 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Wedding Planner",
+ "name": "Wedding Planner",
+ "owner": "Administrator"
+}

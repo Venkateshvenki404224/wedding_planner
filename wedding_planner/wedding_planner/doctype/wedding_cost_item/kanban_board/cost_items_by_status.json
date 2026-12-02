@@ -1,0 +1,50 @@
+{
+ "columns": [
+  {
+   "column_name": "Idea",
+   "indicator": "Blue",
+   "order": "[]",
+   "status": "Active"
+  },
+  {
+   "column_name": "Quoted",
+   "indicator": "Orange",
+   "order": "[]",
+   "status": "Active"
+  },
+  {
+   "column_name": "Booked",
+   "indicator": "Yellow",
+   "order": "[]",
+   "status": "Active"
+  },
+  {
+   "column_name": "Paid",
+   "indicator": "Green",
+   "order": "[]",
+   "status": "Active"
+  }
+ ],
+ "doctype": "Kanban Board",
+ "field_name": "status",
+ "fields": "[]",
+ "is_standard": "Yes",
+ "kanban_board_name": "Cost Items by Status",
+ "module": "Wedding Planner",
+ "name": "Cost Items by Status",
+ "private": 0,
+ "reference_doctype": "Wedding Cost Item",
+ "show_labels": 1,
+ "use_kanban_v2": 1,
+ "card_fields": [
+  {
+   "fieldname": "category",
+   "doctype": "Kanban Board Field"
+  },
+  {
+   "fieldname": "estimate",
+   "doctype": "Kanban Board Field"
+  }
+ ],
+ "title_field": "title"
+}

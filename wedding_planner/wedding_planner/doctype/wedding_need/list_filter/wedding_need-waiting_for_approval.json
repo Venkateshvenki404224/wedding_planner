@@ -1,0 +1,11 @@
+{
+ "doctype": "List Filter",
+ "filter_name": "Waiting for approval",
+ "filters": "[[\"Wedding Need\",\"status\",\"=\",\"Requested\",false]]",
+ "is_standard": 1,
+ "layout_order": 1,
+ "module": "Wedding Planner",
+ "name": "Wedding Need-Waiting for approval",
+ "reference_doctype": "Wedding Need",
+ "route_signature": "status=Requested"
+}
