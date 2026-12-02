@@ -1,0 +1,216 @@
+{
+ "actions": [],
+ "autoname": "WPAY-.#####",
+ "creation": "2026-12-02 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "cost_item",
+  "amount",
+  "payment_date",
+  "mode",
+  "column_break_payer",
+  "paid_by_user",
+  "paid_by_name",
+  "reference",
+  "note",
+  "receipt",
+  "wedding",
+  "payer",
+  "currency",
+  "is_demo"
+ ],
+ "fields": [
+  {
+   "fieldname": "cost_item",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Cost item",
+   "link_filters": "[[\"Wedding Cost Item\", \"status\", \"in\", [\"Quoted\", \"Booked\"]]]",
+   "options": "Wedding Cost Item",
+   "reqd": 1,
+   "search_index": 1,
+   "set_only_once": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "non_negative": 1,
+   "options": "currency",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Payment date",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode",
+   "options": "\nCash\nUPI\nBank transfer\nCard\nCheque\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_payer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "__user",
+   "fieldname": "paid_by_user",
+   "fieldtype": "Link",
+   "label": "Paid by (member)",
+   "options": "User",
+   "hidden": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "paid_by_name",
+   "fieldtype": "Data",
+   "label": "Paid by (type a name if it was not you)"
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reference"
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note"
+  },
+  {
+   "fieldname": "receipt",
+   "fieldtype": "Attach",
+   "label": "Receipt"
+  },
+  {
+   "fieldname": "wedding",
+   "fieldtype": "Link",
+   "label": "Wedding",
+   "options": "Wedding",
+   "permlevel": 2,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "payer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Paid by",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "is_demo",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Demo record",
+   "no_copy": 1,
+   "permlevel": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-02 14:47:19.783167",
+ "modified_by": "Administrator",
+ "module": "Wedding Planner",
+ "name": "Wedding Payment",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Wedding Admin",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Wedding Admin",
+   "write": 1
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "Wedding Admin"
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "delete": 1,
+   "if_owner": 1,
+   "permlevel": 0,
+   "role": "Wedding Member",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "System Manager"
+  }
+ ],
+ "quick_entry": 0,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "payer",
+ "track_changes": 1
+}

@@ -1,0 +1,261 @@
+{
+ "actions": [],
+ "autoname": "WNEED-.#####",
+ "creation": "2026-12-02 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_name",
+  "wedding",
+  "category",
+  "quantity",
+  "column_break_amounts",
+  "expected_each",
+  "expected_total",
+  "needed_by",
+  "status",
+  "section_decision",
+  "decision_reason",
+  "decided_by",
+  "decided_by_name",
+  "decided_on",
+  "cost_item",
+  "section_notes",
+  "notes",
+  "currency",
+  "is_demo"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "What do we need?",
+   "length": 140,
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "wedding",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Wedding",
+   "options": "Wedding",
+   "search_index": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Category",
+   "link_filters": "[[\"Wedding Category\", \"is_active\", \"=\", 1]]",
+   "options": "Wedding Category",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_amounts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "expected_each",
+   "fieldtype": "Currency",
+   "label": "Expected amount each",
+   "non_negative": 1,
+   "options": "currency",
+   "precision": "2"
+  },
+  {
+   "fieldname": "expected_total",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Expected total",
+   "non_negative": 1,
+   "options": "currency",
+   "permlevel": 2,
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "needed_by",
+   "fieldtype": "Date",
+   "label": "Needed by"
+  },
+  {
+   "default": "Requested",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Requested\nApproved\nRejected\nBought",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_decision",
+   "fieldtype": "Section Break",
+   "label": "Decision"
+  },
+  {
+   "depends_on": "eval:[\"Approved\",\"Rejected\"].includes(doc.status)",
+   "fieldname": "decision_reason",
+   "fieldtype": "Small Text",
+   "label": "Decision reason",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "decided_by",
+   "fieldtype": "Link",
+   "label": "Decided by",
+   "options": "User",
+   "permlevel": 2,
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "decided_by_name",
+   "fieldtype": "Data",
+   "label": "Decided by",
+   "read_only": 1,
+   "permlevel": 2
+  },
+  {
+   "fieldname": "decided_on",
+   "fieldtype": "Datetime",
+   "label": "Decided on",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "cost_item",
+   "fieldtype": "Link",
+   "label": "Cost item",
+   "options": "Wedding Cost Item",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "is_demo",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Demo record",
+   "no_copy": 1,
+   "permlevel": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-02 14:47:19.783167",
+ "modified_by": "Administrator",
+ "module": "Wedding Planner",
+ "name": "Wedding Need",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Wedding Admin",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Wedding Admin",
+   "write": 1
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "Wedding Admin"
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "delete": 1,
+   "if_owner": 1,
+   "permlevel": 0,
+   "role": "Wedding Member",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "Wedding Member"
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 2,
+   "read": 1,
+   "role": "System Manager"
+  }
+ ],
+ "quick_entry": 0,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "item_name",
+ "track_changes": 1
+}

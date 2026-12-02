@@ -1,0 +1,22 @@
+{
+ "color": "#FF8800",
+ "creation": "2026-12-02 14:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Wedding Cost Item",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[]",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Balance to Pay",
+ "method": "wedding_planner.api.card_balance_to_pay",
+ "modified": "2026-12-02 16:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Wedding Planner",
+ "name": "Balance to Pay",
+ "owner": "Administrator",
+ "show_full_number": 1,
+ "show_percentage_stats": 0,
+ "type": "Custom"
+}
