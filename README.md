@@ -4,7 +4,7 @@ A Frappe app for one household planning a wedding: budget, cost items, payments 
 
 **Warning: uninstalling the app deletes all wedding data** (weddings, cost items, payments, needs, categories). Take a backup first, see "Back up" and "Uninstall".
 
-Contents: [What it does](#what-it-does) | [Install](#install) | [Add a family member](#add-a-family-member) | [Demo data](#demo-data) | [Back up](#back-up) | [Uninstall](#uninstall)
+Contents: [What it does](#what-it-does) | [Install](#install) | [Add a family member](#add-a-family-member) | [Demo data](#demo-data) | [Back up](#back-up) | [Uninstall](#uninstall) | [Giving someone access](#giving-someone-access)
 
 Publisher: Benchpress. Licence: MIT.
 
@@ -44,7 +44,15 @@ bench --site <your-site> migrate
 
 Installing creates the two roles, the workspace, the number cards, the charts and the 15 default categories. There is nothing to set up by hand.
 
-To add it to a Benchpress bench from a private repository, give the bench a read-only deploy key for the repo, then run the same steps from the bench terminal (`benchctl add-private-app git@<alias>:<your-org>/wedding_planner.git --branch main` does them in order). Run `bench build --app wedding_planner`, never a bare `bench build`, on a small bench.
+To add it to a Benchpress bench from a private repository, either pick the repository on the New bench screen (Benchpress makes the read-only deploy key for you), or from the bench terminal:
+
+```
+benchctl private-app-key wedding-planner     # prints a public key: add it to the repo as a read-only deploy key
+ssh -T git@wedding-planner                   # check: a greeting, then it closes
+benchctl add-private-app git@wedding-planner:<your-org>/wedding_planner.git --branch main
+```
+
+`benchctl add-private-app` checks it can read the repo, then gets, installs, builds, migrates and restarts in order; add `--site <your-site>` if the bench has more than one site. Run `bench build --app wedding_planner`, never a bare `bench build`, on a small bench.
 
 ## Add a family member
 
@@ -72,7 +80,7 @@ Everything lives in the site database and its files, so a normal Frappe backup c
 bench --site <your-site> backup --with-files
 ```
 
-The files appear under `sites/<your-site>/private/backups/`. Copy them somewhere off the server. You can also use Desk: Settings, then Download Backups. Restore with `bench --site <your-site> restore <path-to-database-backup>`.
+The files appear under `sites/<your-site>/private/backups/`. Copy them somewhere off the server. You can also use Desk: Settings, then Download Backups. Restore with `bench --site <your-site> restore <path-to-database-backup>`. On a Benchpress bench there is no database root user, so use `benchctl restore <path-to-database-backup> --site <your-site>` instead.
 
 ## Uninstall
 
