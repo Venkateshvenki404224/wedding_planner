@@ -1,24 +1,15 @@
 <div align="center" markdown="1">
 
-<a href="https://github.com/Venkateshvenki404224/wedding_planner">
-    <img src=".github/logo.svg" height="96" alt="Wedding Planner logo">
-</a>
-
+<img src=".github/logo.svg" alt="Wedding Planner logo" width="80" />
 <h1>Wedding Planner</h1>
 
 **One budget. The whole family. Every rupee in its place.**
 
-[![Release](https://img.shields.io/github/v/release/Venkateshvenki404224/wedding_planner?color=9C2242)](https://github.com/Venkateshvenki404224/wedding_planner/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-F6B83E)](LICENSE)
-[![Frappe v16](https://img.shields.io/badge/Frappe-v16-0089FF)](https://github.com/frappe/frappe/tree/version-16)
-[![Python 3.14](https://img.shields.io/badge/python-3.14-3776AB)](https://www.python.org/)
-[![Desk only](https://img.shields.io/badge/UI-Frappe%20Desk%20only-561236)](#under-the-hood)
+<a href="https://github.com/Venkateshvenki404224/benchpress"><img src=".github/built-by-benchpress.png" alt="Built by Benchpress" height="28" /></a>
 
 <div>
-    <img width="1400" alt="Wedding Planner: the household workspace on a laptop and a phone" src=".github/screenshots/hero.png">
+	<img width="1400" alt="Wedding Planner: the household workspace on a laptop and a phone" src=".github/screenshots/hero.png">
 </div>
-
-[Key Features](#key-features) - [Install](#getting-started-production) - [Add a family member](#add-a-family-member) - [Try it with demo data](#demo-data)
 
 </div>
 
@@ -32,55 +23,70 @@ One workspace shows the whole picture: budget, estimated, committed and paid, wh
 
 Wedding money usually lives in a notebook, three spreadsheets and a family group chat. Nobody knows what has really been booked, who paid the advance, or how much of the budget is left. Wedding Planner gives every member of the household one shared place to write things down, and one dashboard that adds it all up the same way for everyone. It is built entirely from standard Frappe Desk, so it is quick to set up, easy to change, and your data stays on your own site.
 
-### Key Features
+### The Workspace
 
--   **Budget by category:** set a total budget and split it across 15 starting categories (hall, catering, pandit, photography, decoration and more). Rename, remove or re-split them; the percentages are **editable starting points, not advice**.
--   **Cost items from estimate to paid:** each item moves from Idea to Quoted, Booked and Paid. The app works out what is committed, paid and still to pay, and turns an item Paid by itself when the last payment lands.
--   **Payments by anyone:** record advances and balances in cash, UPI, card, cheque or bank transfer, including payments by a relative who has no login ("Paid by Demo Uncle").
--   **Needs and approvals:** anyone can ask for something; an admin approves or rejects it and turns it into a cost item, with a warning when that pushes a category over budget.
--   **One dashboard:** 10 number cards, 3 charts and 5 reports: Budget by Category, Paid by Person, Outstanding Payments, Needs Summary and Payments by Month.
--   **Kanban and calendar:** drag cost items across statuses (the app refuses "Booked" without an agreed price) and see every balance due date on a calendar.
--   **Made for the family's phones:** the workspace, lists and forms work at phone width; a need takes four fields.
--   **Try it in one click:** load an obviously fake demo wedding, then remove it with one click.
+<div>
+	<img width="1400" alt="Charts, shortcuts and reports on the workspace" src=".github/screenshots/charts.png">
+</div>
 
-    <details>
-    <summary>Screenshots</summary>
+One workspace shows the whole picture, served at `/desk/wedding-planner` and registered as an app icon on the Desk home.
 
-    <div>
-        <img width="1400" alt="App icon on the Desk home" src=".github/screenshots/apps.png">
-    </div>
-    <div>
-        <img width="1400" alt="Charts, shortcuts and reports on the workspace" src=".github/screenshots/charts.png">
-    </div>
-    <div>
-        <img width="1400" alt="Budget by Category report" src=".github/screenshots/budget-by-category.png">
-    </div>
-    <div>
-        <img width="1400" alt="Cost items on a Kanban board by status" src=".github/screenshots/kanban.png">
-    </div>
-    <div>
-        <img width="1400" alt="A booked cost item with its payments" src=".github/screenshots/cost-item-form.png">
-    </div>
-    <div>
-        <img width="1400" alt="Cost item list" src=".github/screenshots/cost-items.png">
-    </div>
-    <div>
-        <img width="1400" alt="Outstanding Payments report" src=".github/screenshots/outstanding-payments.png">
-    </div>
-    <div>
-        <img width="1400" alt="Paid by Person report" src=".github/screenshots/paid-by-person.png">
-    </div>
-    <div>
-        <img width="1400" alt="Balance due dates on a calendar" src=".github/screenshots/calendar.png">
-    </div>
-    <div>
-        <img width="1400" alt="Needs waiting for approval" src=".github/screenshots/needs.png">
-    </div>
-    <div>
-        <img width="390" alt="The workspace on a phone" src=".github/screenshots/phone-workspace.png">
-    </div>
+- **One dashboard** — 10 number cards, 3 charts and 5 reports: Budget by Category, Paid by Person, Outstanding Payments, Needs Summary and Payments by Month.
+- **Made for the family's phones** — the workspace, lists and forms work at phone width; a need takes four fields.
 
-    </details>
+<div>
+	<img width="1400" alt="App icon on the Desk home" src=".github/screenshots/apps.png">
+</div>
+
+<div>
+	<img width="390" alt="The workspace on a phone" src=".github/screenshots/phone-workspace.png">
+</div>
+
+### Budget and Cost Items
+
+<div>
+	<img width="1400" alt="A booked cost item with its payments" src=".github/screenshots/cost-item-form.png">
+</div>
+
+- **Budget by category** — set a total budget and split it across 15 starting categories (hall, catering, pandit, photography, decoration and more). Rename, remove or re-split them; the percentages are **editable starting points, not advice**.
+- **Cost items from estimate to paid** — each item moves from Idea to Quoted, Booked and Paid. The app works out what is committed, paid and still to pay, and turns an item Paid by itself when the last payment lands.
+- **Kanban and calendar** — drag cost items across statuses (the app refuses "Booked" without an agreed price) and see every balance due date on a calendar.
+
+<div>
+	<img width="1400" alt="Budget by Category report" src=".github/screenshots/budget-by-category.png">
+</div>
+
+<div>
+	<img width="1400" alt="Cost item list" src=".github/screenshots/cost-items.png">
+</div>
+
+<div>
+	<img width="1400" alt="Cost items on a Kanban board by status" src=".github/screenshots/kanban.png">
+</div>
+
+<div>
+	<img width="1400" alt="Balance due dates on a calendar" src=".github/screenshots/calendar.png">
+</div>
+
+### Payments
+
+<div>
+	<img width="1400" alt="Outstanding Payments report" src=".github/screenshots/outstanding-payments.png">
+</div>
+
+- **Payments by anyone** — record advances and balances in cash, UPI, card, cheque or bank transfer, including payments by a relative who has no login ("Paid by Demo Uncle").
+
+<div>
+	<img width="1400" alt="Paid by Person report" src=".github/screenshots/paid-by-person.png">
+</div>
+
+### Needs and Approvals
+
+<div>
+	<img width="1400" alt="Needs waiting for approval" src=".github/screenshots/needs.png">
+</div>
+
+- **Needs and approvals** — anyone can ask for something; an admin approves or rejects it and turns it into a cost item, with a warning when that pushes a category over budget.
 
 ### Roles
 
@@ -106,7 +112,8 @@ Everyone with a wedding role sees every amount. Do not give the role to someone 
 
 Frappe v16 only.
 
-## Getting Started (Production)
+
+## Installation
 
 ### On a Benchpress bench
 
@@ -147,7 +154,10 @@ benchctl add-private-app git@wedding-planner:<your-org>/wedding_planner.git --br
 
 Installing creates the two roles, the workspace, the number cards, the charts and the 15 default categories. There is nothing to set up by hand.
 
-## Getting Started (Development)
+## Demo data
+Go to `/desk/wedding-planner-settings` and click **Load demo data**. It creates a clearly fake "Demo Wedding (sample data)" with items, payments and needs, so every card shows a number. Click **Remove demo data** in the same place to delete it again. Both buttons need the Wedding Admin or System Manager role. Load it on a trial site, not next to the real wedding you are planning.
+
+## Development
 
 1. [Set up a bench](https://docs.frappe.io/framework/user/en/installation) on the `version-16` branch and run `bench start`.
 2. In a new terminal, from the `frappe-bench` folder:
@@ -179,10 +189,6 @@ Tips for the household:
 -   A relative without a login can still be recorded as the payer: type their name in "Paid by (type a name if it was not you)" on the payment.
 -   Cash counts as much as UPI. If you pay cash with no signal, enter the payment later and set the date to the day you really paid.
 -   Attach quotes and receipts as **private** files (the default in the upload dialog). PDF and photos work best. Public files are refused.
-
-### Demo data
-
-Go to `/desk/wedding-planner-settings` and click **Load demo data**. It creates a clearly fake "Demo Wedding (sample data)" with items, payments and needs, so every card shows a number. Click **Remove demo data** in the same place to delete it again. Both buttons need the Wedding Admin or System Manager role. Load it on a trial site, not next to the real wedding you are planning.
 
 ### Giving someone access
 
