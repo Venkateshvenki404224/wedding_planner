@@ -5,7 +5,7 @@
 
 **One budget. The whole family. Every rupee in its place.**
 
-<a href="https://github.com/Venkateshvenki404224/benchpress"><img src=".github/built-by-benchpress.svg" alt="Built by Benchpress" height="28" /></a>
+<a href="https://github.com/Venkateshvenki404224/benchpress"><img src=".github/built-by-benchpress.png" alt="Built by Benchpress" height="28" /></a>
 
 <div>
 	<img width="1400" alt="Wedding Planner: the household workspace on a laptop and a phone" src=".github/screenshots/hero.png">
